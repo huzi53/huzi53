@@ -11,6 +11,8 @@ I build tools that let AI agents do real work and check it before anyone sees it
 
 Small AI web apps that help with one everyday job each.
 
+- **[Solat Body](https://solat-body.pages.dev)**: a see-through 3D man who shows the movements of the Maghrib prayer, step by step (Shafi'i school). *Not yet checked by an ustaz (religious teacher), so please don't learn from it alone.*
+
 ## How I work
 
 1. Write pass/fail checks before the code.
