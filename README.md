@@ -1,0 +1,18 @@
+# Hi, I'm Huzi
+
+I build tools that let AI agents do real work and check it before anyone sees it. I have ADHD, so the tools do the remembering for me.
+
+## Start here
+
+- **[site-loop-kit](https://github.com/huzi53/site-loop-kit)**: Claude Code skills that score a website, fix what's broken on a phone, and repeat, up to 6 rounds, until every score is 8 or higher.
+- **[obsidian-ai-workflow](https://github.com/huzi53/obsidian-ai-workflow)**: one rules file and a notes template that give your AI agent a memory.
+
+## Working on now
+
+Small AI web apps that help with one everyday job each.
+
+## How I work
+
+1. Write pass/fail checks before the code.
+2. Show proof before saying "done".
+3. Get a fresh reviewer before sharing.
